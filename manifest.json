@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "repository_configured": true,
+  "release_url": "https://github.com/GPT-6-RE6-Trainer/GPT-6-RE6-Trainer/releases",
+  "files": [
+    {
+      "name": "GPT-6 RE6 Cheat Board.py",
+      "version": 20261214,
+      "size": 13514896,
+      "sha256": "d4c133d18d63dad68ebf7d40850d7f04ee958dc862d3c856e7751a95eec56de2",
+      "placeholder": false,
+      "url": "https://raw.githubusercontent.com/GPT-6-RE6-Trainer/GPT-6-RE6-Trainer/main/GPT-6%20RE6%20Cheat%20Board.py"
+    }
+  ]
+}
